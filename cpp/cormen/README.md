@@ -1,6 +1,6 @@
 # Strutture dati dal Cormen
 
-Strutture dati in C++ seguendo *Introduzione agli algoritmi e strutture dati* di Cormen e altri (settembre 2021). Per ora ci sono solo le liste.
+Strutture dati in C++ seguendo *Introduzione agli algoritmi e strutture dati* di Cormen e altri (settembre 2021). Per ora ci sono solo le liste. Ordinamenti e heap in Python sono in [../../python/cormen](../../python/cormen).
 
 | File | Contenuto |
 |---|---|
