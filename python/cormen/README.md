@@ -8,6 +8,8 @@ Algoritmi in Python con NumPy seguendo *Introduzione agli algoritmi e strutture 
 | `Sorting/array_utils.py` | Sottovettore di somma massima, prodotto di matrici ricorsivo e di Strassen, permutazioni casuali, ricerca casuale |
 | `Sorting/Array.py` | Sottovettore di somma massima come metodo di una sottoclasse di `np.ndarray` |
 | `DataStructures/heap.py` | Heap su `np.ndarray`, massimo o minimo o con confronto personalizzato, con ordinamento |
+| `DataStructures/heap_2021_03.py` | Un'altra versione dello heap, di marzo 2021, non corretta né provata |
+| `DynamicProgramming/` | Programmazione dinamica (aprile 2021): pila di scatole più alta, sottosequenza crescente più lunga. Non provati |
 
 Si eseguono dalla cartella `cormen`, perché `sorting_algorithms.py` importa `DataStructures`:
 

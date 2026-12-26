@@ -1,12 +1,12 @@
 # Codeforces
 
-Problemi di [Codeforces](https://codeforces.com) risolti in Python tra agosto e settembre 2021: 21 problemi facili dell'archivio e due gare. Ogni soluzione legge da `sys.stdin`, come vuole il giudice: `python 800/116A_Tram.py < input.txt`.
+Problemi di [Codeforces](https://codeforces.com) risolti in Python tra aprile e settembre 2021: 24 problemi facili dell'archivio e due gare. Ogni soluzione legge da `sys.stdin`, come vuole il giudice: `python 800/116A_Tram.py < input.txt`.
 
 **Le soluzioni non sono state verificate con gli esempi ufficiali** quando sono state raccolte qui (dicembre 2026). Per riprenderle: incolla l'esempio del testo in un file e confronta l'uscita.
 
 ## `800/`: archivio, difficoltà 800
 
-Il nome del file è il codice del problema: `116A_Tram.py` è <https://codeforces.com/problemset/problem/116/A>. Tutte si avviano. Il file del problema 110A si chiamava per sbaglio `100A_…`: rinominato.
+Il nome del file è il codice del problema: `116A_Tram.py` è <https://codeforces.com/problemset/problem/116/A>. Tutte si avviano. `4A_Watermelon.py`, `50A_Domino_piling.py` e `96A_Football.py` sono di aprile 2021 e usano `input()` invece di `sys.stdin`. Il file del problema 110A si chiamava per sbaglio `100A_…`: rinominato.
 
 ## Gare
 
