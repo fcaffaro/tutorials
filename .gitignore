@@ -15,7 +15,8 @@ build/
 .env.*
 !.env.example
 
-# Dati e modelli
+# Dati, modelli e log
+*.log
 data/
 datasets/
 *.pt
