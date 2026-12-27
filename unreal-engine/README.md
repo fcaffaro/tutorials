@@ -12,3 +12,5 @@ Cosa c'era:
 - Una seconda prova, `Isola`, è rimasta a un terreno sullo Starter Content.
 
 Nessun codice C++, solo blueprint e asset binari. Mappe, materiali, geometria e texture del tutorial sono in `personal/_archivio/unreal-tutorial-2018.zip`, solo in locale. Per riaprirli serve l'editor 4.18 o una versione che li converta.
+
+Due registrazioni del livello in gioco (14 aprile 2018, 1080p, 37 e 24 secondi) sono in `personal/_archivio/unreal-tutorial-2018-video/`, solo in locale.
