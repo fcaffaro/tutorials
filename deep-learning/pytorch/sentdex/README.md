@@ -5,6 +5,7 @@ Esercizi del 2020 dalla serie [Deep Learning with PyTorch](https://pythonprogram
 | File | Contenuto |
 |---|---|
 | `mnist.py` | Rete a strati completamente connessi su MNIST, che si scarica da sola |
+| `appunti.md` | Appunti in inglese presi durante la serie: perché mescolare e bilanciare i dati, classe della rete e del dataset, come valutare il modello |
 | `dog_cat_classifier.py` | Rete convoluzionale su immagini 50×50 in bianco e nero di cani e gatti, con registro dell'addestramento in `model.log` |
 
 `dog_cat_classifier.py` vuole le foto in `PetImages/Cat` e `PetImages/Dog`, dal dataset [Microsoft Cats vs Dogs](https://www.microsoft.com/en-us/download/details.aspx?id=54765). La prima volta va messo `REBUILD_DATA = True`, per creare `training_data.npy`.
