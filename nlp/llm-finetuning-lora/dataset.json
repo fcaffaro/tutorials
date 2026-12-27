@@ -1,0 +1,10 @@
+[
+  {
+    "prompt": "Explain the concept of polymorphism in object-oriented programming.",
+    "completion":  "Polymorphism is a core concept in object-oriented programming that allows objects of different classes to be treated as objects of a common superclass. It enables a single interface to represent different underlying forms (data types). There are two main types of polymorphism: compile-time (or static) polymorphism, which is achieved through method overloading and operator overloading, and runtime (or dynamic) polymorphism, which is achieved through method overriding. Polymorphism enhances code flexibility and reusability, allowing developers to write more generic and maintainable code."
+  },
+    {
+        "prompt": "What is the difference between a stack and a queue in data structures?",
+        "completion": "A stack and a queue are both linear data structures, but they differ in how they manage the order of elements. A stack follows the Last In, First Out (LIFO) principle, meaning that the last element added to the stack is the first one to be removed. Common operations for a stack include push (to add an element) and pop (to remove the top element). In contrast, a queue follows the First In, First Out (FIFO) principle, meaning that the first element added to the queue is the first one to be removed. Common operations for a queue include enqueue (to add an element) and dequeue (to remove the front element)."
+    }
+]
