@@ -37,6 +37,7 @@ Appunti, esercizi e prove fatti seguendo tutorial e corsi, una cartella per argo
 | [python / functional-programming](python/functional-programming) | Funtori, monoidi e monadi in Python: un `Maybe` per i campi opzionali di un JSON, validazioni concatenate, monade come decoratore | Appunti propri | 2025 | Non rieseguito |
 | [machine-learning / kernel density estimation](machine-learning/kernel-density-estimation/kernel-density-estimation.ipynb) | Stima di densità con kernel gaussiano: teoria, versione scritta da zero e confronto con Scikit-learn | Appunti personali | marzo 2024 | Rieseguito il 26/12/2026 (numpy, matplotlib, scikit-learn). Corretta la normalizzazione del kernel: la curva originale non aveva area 1 |
 | [machine-learning / prophet](machine-learning/prophet) | Previsione dei passeggeri aerei mensili con Prophet: modello, 12 mesi futuri, componenti | Guida rapida di [Prophet](https://facebook.github.io/prophet/docs/quick_start.html) | ottobre 2025 | Non rieseguito |
+| [messaging / rabbitmq](messaging/rabbitmq) | Code di messaggi: producer, consumer, exchange `direct` con due code, broker in Docker | Appunti propri, documentazione di RabbitMQ e `pika` | 2025 | Non rieseguito: serve Docker |
 
 ## Corsi in repo separati
 
